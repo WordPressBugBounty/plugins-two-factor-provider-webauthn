@@ -928,6 +928,7 @@ class ComposerStaticInitWWTFWA
         'WildWolf\\WordPress\\TwoFactorWebAuthn\\Vendor\\Symfony\\Component\\Cache\\Traits\\Relay\\Relay502Trait' => __DIR__ . '/..' . '/symfony/cache/Traits/Relay/Relay502Trait.php',
         'WildWolf\\WordPress\\TwoFactorWebAuthn\\Vendor\\Symfony\\Component\\Cache\\Traits\\Relay\\Relay50Trait' => __DIR__ . '/..' . '/symfony/cache/Traits/Relay/Relay50Trait.php',
         'WildWolf\\WordPress\\TwoFactorWebAuthn\\Vendor\\Symfony\\Component\\Cache\\Traits\\Relay\\Relay61Trait' => __DIR__ . '/..' . '/symfony/cache/Traits/Relay/Relay61Trait.php',
+        'WildWolf\\WordPress\\TwoFactorWebAuthn\\Vendor\\Symfony\\Component\\Cache\\Traits\\Relay\\Relay62Trait' => __DIR__ . '/..' . '/symfony/cache/Traits/Relay/Relay62Trait.php',
         'WildWolf\\WordPress\\TwoFactorWebAuthn\\Vendor\\Symfony\\Component\\Cache\\Traits\\Relay\\SwapdbTrait' => __DIR__ . '/..' . '/symfony/cache/Traits/Relay/SwapdbTrait.php',
         'WildWolf\\WordPress\\TwoFactorWebAuthn\\Vendor\\Symfony\\Component\\VarExporter\\Exception\\ClassNotFoundException' => __DIR__ . '/..' . '/symfony/var-exporter/Exception/ClassNotFoundException.php',
         'WildWolf\\WordPress\\TwoFactorWebAuthn\\Vendor\\Symfony\\Component\\VarExporter\\Exception\\ExceptionInterface' => __DIR__ . '/..' . '/symfony/var-exporter/Exception/ExceptionInterface.php',

@@ -780,6 +780,7 @@ return array(
     'WildWolf\\WordPress\\TwoFactorWebAuthn\\Vendor\\Symfony\\Component\\Cache\\Traits\\Relay\\Relay502Trait' => $vendorDir . '/symfony/cache/Traits/Relay/Relay502Trait.php',
     'WildWolf\\WordPress\\TwoFactorWebAuthn\\Vendor\\Symfony\\Component\\Cache\\Traits\\Relay\\Relay50Trait' => $vendorDir . '/symfony/cache/Traits/Relay/Relay50Trait.php',
     'WildWolf\\WordPress\\TwoFactorWebAuthn\\Vendor\\Symfony\\Component\\Cache\\Traits\\Relay\\Relay61Trait' => $vendorDir . '/symfony/cache/Traits/Relay/Relay61Trait.php',
+    'WildWolf\\WordPress\\TwoFactorWebAuthn\\Vendor\\Symfony\\Component\\Cache\\Traits\\Relay\\Relay62Trait' => $vendorDir . '/symfony/cache/Traits/Relay/Relay62Trait.php',
     'WildWolf\\WordPress\\TwoFactorWebAuthn\\Vendor\\Symfony\\Component\\Cache\\Traits\\Relay\\SwapdbTrait' => $vendorDir . '/symfony/cache/Traits/Relay/SwapdbTrait.php',
     'WildWolf\\WordPress\\TwoFactorWebAuthn\\Vendor\\Symfony\\Component\\VarExporter\\Exception\\ClassNotFoundException' => $vendorDir . '/symfony/var-exporter/Exception/ClassNotFoundException.php',
     'WildWolf\\WordPress\\TwoFactorWebAuthn\\Vendor\\Symfony\\Component\\VarExporter\\Exception\\ExceptionInterface' => $vendorDir . '/symfony/var-exporter/Exception/ExceptionInterface.php',

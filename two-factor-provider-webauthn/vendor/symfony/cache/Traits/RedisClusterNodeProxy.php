@@ -16,7 +16,7 @@ namespace WildWolf\WordPress\TwoFactorWebAuthn\Vendor\Symfony\Component\Cache\Tr
  *  individual \Redis objects.
  *
  * Calls are made to individual nodes via: RedisCluster->{method}($host, ...args)'
- *  according to https://github.com/phpredis/phpredis/blob/develop/cluster.markdown#directed-node-commands
+ *  according to https://github.com/phpredis/phpredis/blob/develop/cluster.md#directed-node-commands
  *
  * @author Jack Thomas <jack.thomas@solidalpha.com>
  *
